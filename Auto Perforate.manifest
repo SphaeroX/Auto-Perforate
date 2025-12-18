@@ -1,0 +1,12 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"author":	"Manuel Gaschler",
+	"description":	{
+		"":	"An automated tool for generating perforation patterns on planar faces. Features customizable hole shapes (Circle, Hexagon, Triangle), dynamic density control, and smart edge detection to prevent geometry errors."
+	},
+	"version":	"",
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"ScriptIcon.svg"
+}
